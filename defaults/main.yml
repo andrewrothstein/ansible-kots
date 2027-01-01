@@ -1,6 +1,6 @@
 ---
 # defaults file for kots
-kots_ver: 1.124.5
+kots_ver: 1.134.9
 kots_mirror: https://github.com/replicatedhq/kots/releases/download
 kots_arch_map:
   aarch64: arm64
@@ -734,3 +734,409 @@ kots_checksums:
     linux_amd64: sha256:38a6fe9710c7d41fa3cf975c9327076d6077dccdacd7ff20592bae5c0a18fb89
     # https://github.com/replicatedhq/kots/releases/download/v1.124.5/kots_linux_arm64.tar.gz
     linux_arm64: sha256:299ee1136ab4316e02a9dbbdd97d40fb8f0eadc75729af5721873f2cd17d02f8
+  '1.124.6':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.6/kots_darwin_all.tar.gz
+    darwin_all: sha256:142c9ac79edb31d5a29a721d7d87f18d66f89e87c0be42e6dbabde90c1621649
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.6/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:5291a598d97b1ae98497f0ac24c81ad6993bb6f27723cb040b55d68e9c68167b
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.6/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:97df0e034e4066cb05575bb9d3ec79d4e88fa8d4e25bbaaeae66d35721dd1cb4
+  '1.124.7':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.7/kots_darwin_all.tar.gz
+    darwin_all: sha256:40582b27c7b775842698df5c36890285df1f08ab909748d669192d2ab54c6f21
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.7/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:1be78c2d04998b4daef97974cbafbe58a9fbe221cbcecc27e536dc6759fb4491
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.7/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:80d59db0f7790bfbb28a91689368004dcb9b98a97ff3da39e8b7c1a832d17220
+  '1.124.8':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.8/kots_darwin_all.tar.gz
+    darwin_all: sha256:30095560d3f22f3e77b455206a15881b6b540904ffcd2dc60a955b2ddb9d8d7a
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.8/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:a90b58e9992d2c32f5861aeaaa21ca70ac149e85347ddac2cfdeaf6a9fdca453
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.8/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:5c21b5b3857be1f90d1c9d9b9817f2012ad75e56ade3284b6aa715bfcadbe035
+  '1.124.9':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.9/kots_darwin_all.tar.gz
+    darwin_all: sha256:2834fba161642281dc233dcf63be6827567fe987500de27fb0c414e12d812de1
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.9/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:f91434888b77d5ff78fb44b56f8cae686c423b2e23cc6a78da046fd725ee9d77
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.9/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:bb2cfa6f85b2f8193b0dcf23f711a3ebd9b696de0ce0b53ec130d42c194b66be
+  '1.124.10':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.10/kots_darwin_all.tar.gz
+    darwin_all: sha256:76ab887ce9f6d232a932f7c1801e16f70c1b285f680459ea88841e2d32007516
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.10/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:c931f6e7849b92cf8bfba94199e645aa21667674c1c90916426158270755d4a6
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.10/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:d967127cb673f4d3dd8d09980a0750c980b438fc293df9cd2ec3df8be84d6292
+  '1.124.11':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.11/kots_darwin_all.tar.gz
+    darwin_all: sha256:01cfa00c27c82760e77da938db289edfa2a85cbf868eb913f59656ce341c4ff1
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.11/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:feebf6c70f7a965ef6bb82e6ff89d9c4a614d5beb03a463f415d372d9e72de1d
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.11/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:20c74d91ecd62928120d50a38cbd6e8b27a7b3e4cbbee032136600b1a2a04e16
+  '1.124.12':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.12/kots_darwin_all.tar.gz
+    darwin_all: sha256:f88b0c9cedb6e54081ec9c85e1fa22ed9a3508672fcc4dc4e8709727c115ddfb
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.12/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:e20f878b9a3c59003166d8e277aff3ff598272264505cb79201bdc8ba4ca729d
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.12/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:356a47738daea839e569d28f76086e2d8e918950f0c494f2356425ee3bbde160
+  '1.124.13':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.13/kots_darwin_all.tar.gz
+    darwin_all: sha256:725fe22002fc77a18f563e8bf5046229ef62bc48434e1c5055c09a78a9b9cb4e
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.13/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:1d4c696727f5411d18fb945f58cdac05b74d33efba2b25136cd6ee31847290ef
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.13/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:c95333039e905eca7617acc3dc0849429d2756c3313c98b71d47b15b717bbde8
+  '1.124.14':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.14/kots_darwin_all.tar.gz
+    darwin_all: sha256:9efa4dafc41f728783e85e45d53cef8f2430fd45bdd11f1081c3a069d85c850f
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.14/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:c0ed48e55e4f5794b7234277d57c6b4ab21f42ac2a9a4d69656408e52afffe3a
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.14/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:9a2c47fe759264385efa1d783e45207cb5c4b212c391aeb19670160271561b74
+  '1.124.15':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.15/kots_darwin_all.tar.gz
+    darwin_all: sha256:612852ff8c827b691fa931cb91679815907219a9e5c9e3d29ebcff261b77efec
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.15/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:3ad224c145736a07e9468b5ccffb88e7bd35a9c4ff147caf5bbc25f32362d057
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.15/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:f57edc7f594932da96f46af57611048111abcef39da864c9ee8e38c8dc9969db
+  '1.124.16':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.16/kots_darwin_all.tar.gz
+    darwin_all: sha256:f625edd65c8dc75c7afe25cc6f8b165057eddb9f7baa1a9bf30183e14b724e23
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.16/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:22e16030f3b33fe7fbed0010c8be5af4b5a3be914b74218f93fbfbe9179d3b39
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.16/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:9611714e3e5ef89dd7b17bc0c1dec6ef5f13cebfb71d8d18731a4f530ca0765f
+  '1.124.17':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.17/kots_darwin_all.tar.gz
+    darwin_all: sha256:f5d0d7d99edc8d46f8bb0fe64029ea83596c56cb7207f97d23e336f22e5504ed
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.17/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:ba5ba9b3672a273e4841b2d6ef34a7a9b44044465572146c06af51c7d86806fd
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.17/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:7359e3a12bc394ee1b7ec4c5694c6ef9a50302f88aaa5d70a0e68878b9c585c9
+  '1.124.18':
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.18/kots_darwin_all.tar.gz
+    darwin_all: sha256:5aa0b8f51f978c1df04947a80de9424748684e67d752129dd1a1b38fede973d3
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.18/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:78c971a184d7ab7684f783c63e5557e4eefe56f7ec303b70e70c3dcd8560b93b
+    # https://github.com/replicatedhq/kots/releases/download/v1.124.18/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:82ace44baa8249d8dd6512ef4ea9fb566c2d16a16a331ce4f080dd72214fdacc
+  '1.125.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:a7b96f95cc7e1249a4cc3c2aec33e35c0931d6d27e3038022acd017e279f112d
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:6d15cf9e182184fa743d45938be24e98173d44b251e3f59b9a3b95d43f313f5e
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:3bf364042da7e11d38dcc09cf826c77d85887393bdd10eb5fa3603814cd34999
+  '1.125.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:cd576e018c840c3b6df062b8f818f0a52c252bfd2647b8fcfd304b5e4e347cdc
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:1620a01948145d9970e9621466ce0b923f791953e14110e6a19e856d16ab36e0
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:79ccea0d18bdbfeed2a6d0a65546be6b32aecd67845b8cf482d6cbe9171177ae
+  '1.125.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:da9b0388464ba0949fc878820b9d6700377e34ffcd56d3498da041cac01806cf
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:a52fda87bdaacb4221df3e8134cfece0abe14d9f81ff629ed38038dcd99e81cd
+    # https://github.com/replicatedhq/kots/releases/download/v1.125.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:a982931a91efd401927a363e97c14681f5e33750997ee927b52988bb5070af2b
+  '1.126.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.126.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:68b0d6cbf6205c165f7bbcfd4fa98826f9fa174a8f6934f09d29b6ccfd33ff6c
+    # https://github.com/replicatedhq/kots/releases/download/v1.126.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:9077ea6e4b93ff34daaabf759f9434b8dc272cb330d39295bf68764d9ad53e2d
+    # https://github.com/replicatedhq/kots/releases/download/v1.126.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:b87239b37c0142ee62e0792eb8179cc5aff4158af2498a093306776641a1a976
+  '1.127.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.127.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:b0beb9ed9aaf038767e81ead6559eea449dded67f89bfd53ced0a13559442af2
+    # https://github.com/replicatedhq/kots/releases/download/v1.127.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:4084b460e96b3a777ab20cb8f57d6aa548498032a43945d954abb53dbda7a2f6
+    # https://github.com/replicatedhq/kots/releases/download/v1.127.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:e2457beb6202d5a0643b3ce4a11a7f51b5ce7ac57fe37fbe59a612944434a9e8
+  '1.127.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.127.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:7c5e2af77e8045646bc741d4487e89b63615ed086db16650773cd9a62a2cd755
+    # https://github.com/replicatedhq/kots/releases/download/v1.127.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:5df579d5c7b103920dc297247d38bb9088cc5c0415902f2d66853751bdae6fab
+    # https://github.com/replicatedhq/kots/releases/download/v1.127.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:7edda0309f99f33e5ffa1aff400d0662998cf6136c77e826fa93d2a5e72ee792
+  '1.128.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:7ef0e9801f6852673641aead2873ab3b95687e7712b928942d6f59dfacfb22f1
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:e0ff73c1c4a16ef9b75f8c73b0859aedc03b9645e61e7106b6f5e28f1ee2efe6
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:30e1ab983c5e0c6b343b72ac3528a5354c2cd8e4f61d5d8da6804fc9e9b9c50e
+  '1.128.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:fddb61beece78fe3bd96857f9c64fd1aff95ab6e0b9a3fcc75765c6aa031dfd0
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:ad46cd5e432f3a7dd41633e1cacf6a03c1234cfd723a349ecc8574b0bef40a09
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:4de22bb620cd99f016bbd8f74a2dc3dd5636d9aa44902f65edc36a1ebf47454d
+  '1.128.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:9ab09ed29710b0cef37d1acf10cc4dd05da4cb9420f319785918b4cb2feec295
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:384075c96d2974ee01b09c4bd96888d836099a901922a4c28e83067d7f678676
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:04196c45ce8857bad3576c3d5c6d8ce4eb29b079a80f85d6fae5401662d6f943
+  '1.128.3':
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.3/kots_darwin_all.tar.gz
+    darwin_all: sha256:e6f393e94ae9e91a157b648393e579c5d2f94bd299d5c2e0511fc0bad9c63d26
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.3/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:83a99320a5d9f332c85c1bd0a3e0f806e9bf4582cc538cca7bc0a7712a839437
+    # https://github.com/replicatedhq/kots/releases/download/v1.128.3/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:a36521fa64141b8fc4c320cbe9244bea850a01e34b825a3af975868ef86c224b
+  '1.129.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:7a270f04350894e0c4d5b6f5ce29baaefafa10086ac4f54437dc9ba4214f3d64
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:46fb5d8cdfcbcd736b8a45dc947a9804afcc4ca271fbaa41314fe44af9f83124
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:0e4b46da834b2df8a80bcbeea8fd6a9f777159253fbc49a432ddef49c37e0897
+  '1.129.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:074ce62b951db7f0ed5e96ae3f005fd96a4fb46ce595530dd54121bf02573170
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:a5f82604dc100239fe5b655533ff4ac6cd30dd516dc4e9e60ecf0aade41f5070
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:ce42b2b3ef33ee16fedf2d34918c44a217136dd1f5b91a10cd188b8cbdd39cc0
+  '1.129.3':
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.3/kots_darwin_all.tar.gz
+    darwin_all: sha256:f842f9f01df32dba1ca3187f57fdac4a8f4022a6bd86825797dc4ffbc1777436
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.3/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:985298207e7569b5cd4f4694dc82afb8faf7c8263eac408a124a4e96ec71ef8c
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.3/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:1252db9d92bbd430a25e2634b522313c90a47ac7f62d2cf4c86015bdbb363a2c
+  '1.129.4':
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.4/kots_darwin_all.tar.gz
+    darwin_all: sha256:e31a050e17e9664cde52543658be6d149639cf5a6fd675ed765bc03f8da22947
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.4/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:184d3f6ae61d20d4f7dc4412256a7126acd41014c0d1d173463cdd02c21231a3
+    # https://github.com/replicatedhq/kots/releases/download/v1.129.4/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:3fab2d82fcfc558534b1c838b2663b6bb70758565633e3a888e3e0ae0a72a6e1
+  '1.130.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:571f0ab42666fe72e7c87765d002b7749dbc41d59b7d0bc74f15fa1de4e7e245
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:ea12887ca9ce5b9cf379cc3f25aa3c60df77071efb9e6e86c7dce2027ec138f4
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:a5a871d8f8ec0de2bbf907cb5d12b6b6b5dfcc4c2e40df914f809fda92ad027d
+  '1.130.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:8c4ea2e08fe3a932490f1dcd0c7eedac5d9853b4ed623923c3c904e373ced8ae
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:84511ab8ef404d897f9c2881b5ba017f36fe5f618fc87b25ad65d1ed33cf0d9c
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:660fb16179323ce7342d7414dbccdcdc5403b99e07c271629f888afe6dc73ecf
+  '1.130.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:74424898e98035543c8a786466801836bc793e9ecb34ec784be9a42f29922bee
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:361901c63b19ae6c0df43e0ec15568a38440cd62ffad7505eb668ee7e90514bc
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:1fc8b1661bf7ba76473aa3384097c62e0e54be2f827116a53a02ef3c37d03dae
+  '1.130.3':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.3/kots_darwin_all.tar.gz
+    darwin_all: sha256:fe8e8441c9275b000351fe43ce35c8eb98cdaed0e7d90e910efd30ffca826850
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.3/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:ba0b0d3d9d306d86c31ace01a5117a32b91705119c632e5cb5b5ba1747d960c3
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.3/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:415204e39e55356212f43cf87c77ab2dbbb5099e160bc69a138adfb0f679c317
+  '1.130.4':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.4/kots_darwin_all.tar.gz
+    darwin_all: sha256:2efb700e6afffd301224d8b6f0e0edd0e28193a7a6e4c548aae24596a6ec3abb
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.4/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:f4b01062a2aac91d1e6e14ab59149650d62ff2cc12c7022e9c4ac6d46a2cf876
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.4/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:b6d6707b66b9a6459e56677a2e6434d902ee2bc3bb362b1a2f0e8f5c7f607fd8
+  '1.130.5':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.5/kots_darwin_all.tar.gz
+    darwin_all: sha256:6144a26e5877d4fe25a348ba0e827f6134706dedd014a0cabc3894d84dfd9301
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.5/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:3aad219c1c646dfc87a0d89d8d1851d697b3a9941a3d7e3159976e099ea208af
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.5/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:4a2a5967aeed5c1f9c4c66006f9970ad26e5848c45a00ced1d49dd9a16eb73df
+  '1.130.6':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.6/kots_darwin_all.tar.gz
+    darwin_all: sha256:35be435a0507c07c86b2b7c43e91d63147bd01384cf39e725d427bd7c4450cd5
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.6/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:f879d26df32ea09ed4046d88a0664093646c91f8d6359defabc3b3f9c8a6c56b
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.6/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:39f9b6bfe25dd147c7770beceffb3b1ec402f26707af59af2e8f62b87c76504c
+  '1.130.7':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.7/kots_darwin_all.tar.gz
+    darwin_all: sha256:2f7938e56973c6dd2112e053bf52ca7df366428f60c71b4473fa7d1f11bec252
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.7/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:7af9b6725d6fd03fe5d92c7579ad43f5cecab99ed7099cf77d309e3269f3cc47
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.7/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:f1234652aae8c354c9d42b8a7682c521ab4fc52cd59052c4d50e7b26e09d9ce9
+  '1.130.8':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.8/kots_darwin_all.tar.gz
+    darwin_all: sha256:1cb3754a1155693cf8bee39d402e3d2b3e336831782318dc46d5f3ed55ab1056
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.8/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:5a641d0e9b38ed967bcb52ccc5cf2076013782e48bd662fa2da50c86dae65d42
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.8/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:07c8e0d87c041efadddea55e3680c37bfa81eaa6590d94c31a1aa6ba27a7c2e8
+  '1.130.9':
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.9/kots_darwin_all.tar.gz
+    darwin_all: sha256:9f1800260fec64a9b61ffe698b9443e50b6d37c493d3bf49be10a9cba5a0cac5
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.9/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:c5e2175f4d63b698acc0e3c56a7ae2b60eb27ae34624b9b5b3c4328fe1eb0f8f
+    # https://github.com/replicatedhq/kots/releases/download/v1.130.9/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:ab4ddbdf120d1d067d0687dc0034aa4b65b0d0529765f695c53874f46d3e6abc
+  '1.131.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:1bcb45a8cf6d7375b2281259baf1019820eecc98e329eead6ec4fc9e0ccc8d4b
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:bfb9ce9efa7c7a9f4665a75183661ec22501d6c8999c941f553402998ae30956
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:19d090bae0c94f092c9f118c447c485fc61974cecccab5e9f3274a9f61ed148d
+  '1.131.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:39563b83057cacd7babbbfe6c01a6135ebef03b27369f9e54c283e7d22f5f1aa
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:bcc9c59813b2c340ecf8ab571ac61d3be5a8686400384ee6867ae4184c70deff
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:8448b863e4ca641d45e64f1a76ac97bf03ad9612de7d7d6597f501d6fe541c70
+  '1.131.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:536a989376f441021246301ef79f0c312a86b140921229d55fe93a74e586c03f
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:b66ef9ae53739219de61e4aa0b241b259d2e0e141ebc8e2b79524fb08d90c540
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:62d53720e98d3576ade3928e63318c1aec86db8b2b32e9f2c6ddf590ed431022
+  '1.131.3':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.3/kots_darwin_all.tar.gz
+    darwin_all: sha256:4a3733947fd18f8ce8c880a7d585f748cfe99b35d0d0bc6cd3be32644ab633e5
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.3/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:07289fa0f13b368d8523a608e4d890f64b80cb6cb2d3d1c988fa64d74c2569fc
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.3/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:75bc7cbddcf45789169a35be52a3018dc9440a4ac1ecd2055b51aeb01c6b4879
+  '1.131.4':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.4/kots_darwin_all.tar.gz
+    darwin_all: sha256:e1bd455156f5aa55bc8a63b6ad85bd99bf3fb2a83d37e4029fb3c843724e5c2a
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.4/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:c679e4d754192908c001167dcb85e58a87236a06c1553fa8a3240b7cf7c0abf5
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.4/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:c86608dbbd77e2a049d5ceaccc369514fc42175081b798dfa0b42cc9494fb27e
+  '1.131.5':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.5/kots_darwin_all.tar.gz
+    darwin_all: sha256:a6b290a7055709a19b61a9d3008b9e4ac17d0d077a76e092268496c6fbf8a443
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.5/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:9594b042e3076949c32ddaf5eb5fd2da0dd0b8d3013c835a3e80ce4fa563a4ea
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.5/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:b4b9889a681669c5635d9faf76d90a8c14398e321dade9d34dbe68ace359e185
+  '1.131.6':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.6/kots_darwin_all.tar.gz
+    darwin_all: sha256:46e159e93503b51fb8a2924a5edae7d41034bfdb8eeceefd6d4e9583a40c4260
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.6/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:8411334d24f5225250e506aeade26c0293b72ee23a9a6c2981e35e8e7f12e4b2
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.6/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:19e6a409d200dd451fefc71c882a26a5a64b7c939b08b67399bb9fa33125d20b
+  '1.131.7':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.7/kots_darwin_all.tar.gz
+    darwin_all: sha256:292fb3af1dec45cc2c515810800241c28c71e1087b74f2dc0c9c331c95f016c2
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.7/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:bb95c01c2192902eaf170dda7f4b835c2225f76bf2d0fb99f71bfd6ac1877cde
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.7/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:7f1b654256a8da52060be4a18653475f171155ab830e570b7323af7f12cda273
+  '1.131.8':
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.8/kots_darwin_all.tar.gz
+    darwin_all: sha256:ca5ca53723ba3f778450f4df217abfdac38bdb20866943eec2b71c388002ed43
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.8/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:7e9ab785910ec0ee929ed2c6f5571f4547a08d9a23e3516580d5af7e483dbc0c
+    # https://github.com/replicatedhq/kots/releases/download/v1.131.8/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:cc05f3cd2d2f6d4bd34c1a99989a8317ca91552c180479148b5be1a8c637ec7a
+  '1.132.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.132.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:d02c3ef231428df74499493e63b875cf05b3c6f15514fddaabc23e2bbf15cbb2
+    # https://github.com/replicatedhq/kots/releases/download/v1.132.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:d4b7e4f1c61a6fab57dc107c4681e08e56bbd94cc561e55bb0cc96f636cfc424
+    # https://github.com/replicatedhq/kots/releases/download/v1.132.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:14ade4f08e7c3171acd36fed47be531f71da34e62eae5b80164e7638e3d32d34
+  '1.133.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.133.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:6da296523706db767ffe5438af8272524ba940a85e6d0cf8fc851a21e325e6f3
+    # https://github.com/replicatedhq/kots/releases/download/v1.133.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:b13e3cf7c5aeede5cc7802b2ff8b3745ec9db18d1e5bbe42f4c111fcc9f13ef3
+    # https://github.com/replicatedhq/kots/releases/download/v1.133.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:743a9a730de78d2233fd31382a3409130c0e2bad40a7db450dfe1b23e4ff9297
+  '1.134.0':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.0/kots_darwin_all.tar.gz
+    darwin_all: sha256:57037113f6ceb6839a95afd38f5f56a958c924c5bb4373bf349a963e8d2b3b93
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.0/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:cb4a489347a1594bd516cefae99d24315e055db51905c63b922465acbac9cefb
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.0/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:913e5d47c13b102b58e52a57c398332b6846b0aafd3353a753abf3a98ea1f287
+  '1.134.1':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.1/kots_darwin_all.tar.gz
+    darwin_all: sha256:0844c4e89012a5b1f7e83359c0f0bbf6e5d171d0781709762340a54ac9686cef
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.1/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:933f9f38ada4cae4e1b56536ab55b5d9aa788c7727d4c7d3da88ae4a4b650bcb
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.1/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:19c32b9ad59ab6b5b4d37246a1facd90b9fab48d7d0f9fb6c5692b998a78f5cf
+  '1.134.2':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.2/kots_darwin_all.tar.gz
+    darwin_all: sha256:fa71514e9461c0b02c64eb98f934960ce053e37709b1d69943293dad3c5d92e2
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.2/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:0795fea0fa0a0ea6706cdfb19f77812a6dc74427064b8ca92efd79a97673b3a7
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.2/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:28b644ff559f4b511775b103943d9d4e157d366df0bd4c58e57475c2e268d2ed
+  '1.134.3':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.3/kots_darwin_all.tar.gz
+    darwin_all: sha256:8a9aa422eb9e98b28cc80f97b00f3be1d896c35da1aad18abbb70306fea0b9f6
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.3/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:f4348afaeabb2a403436d1a3432a1aa56ce6f747b795d7f8cf0e1fe028379242
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.3/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:1828aa3e0247c0a829d3b84a99a9391563af534d32ed96344c53c99be6282400
+  '1.134.4':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.4/kots_darwin_all.tar.gz
+    darwin_all: sha256:e49f2811b5b2f219b298940a54774f6a1f4223f13c6a39da25715d0dd4e70f1b
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.4/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:7bb6add98888ea10e403cd91b210f144a78dc6b6728ccc7ba4e6a45c67c17cc5
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.4/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:69dbe6c2a48d1ddee1f4e03bf0022624f6597347323d79bbc97f371484754bba
+  '1.134.5':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.5/kots_darwin_all.tar.gz
+    darwin_all: sha256:2feae97e9d78c13646a41861d37d09aa39fc1d33f518201025ba31ea60012739
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.5/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:06679c325b0e172330c82f8a93f9eaccd34fa5a15703a541ef87c8d606b55d9c
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.5/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:68b23529a461d4dd0974f33fc09b66af25e4e7feea9aee1cb9173a8215bb67c4
+  '1.134.6':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.6/kots_darwin_all.tar.gz
+    darwin_all: sha256:f09c47470632a2b8ccb445ab4f673ff388c4ef0f6de68c6962e31a58a3c6b607
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.6/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:4a8c76b51fb13d1ac769308b8b6218c68cdfda3ec00e20e432b49844096738e4
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.6/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:12a045dfc2821063355ffbaa2d0d217f73a6454eb2f577e59eb9824db170944f
+  '1.134.7':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_darwin_all.tar.gz
+    darwin_all: sha256:15f202704cb3ca2dfc12ef379cbb4ae8f1c0565f16d0b0e40bb7762011273404
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:8336d01bc3bfd883648a10572393f77788557e6c4ff4812401f315ed7b1f0754
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:57e1db7a7fd3075f1906704df5ce65679f5ade77308a1f80c519736fbe6d4569
+  '1.134.8':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_darwin_all.tar.gz
+    darwin_all: sha256:77b3810ed9aae3cac37c4a767a9c08c3d648e957bc161e9b60ea8f1059897442
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:2e66b39a23ada60bb4acebb109a5385e16762992187c2057b2fcf3fce06b54e1
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:e60a6812f32fa81f68f09c6db3c04ad0c456c4ab871eaa10c4960008e06d6475
+  '1.134.9':
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_darwin_all.tar.gz
+    darwin_all: sha256:a29e241ca09f88b572ec9a47de3484610b4c67a87dbe3c92d9145223311ee71f
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_amd64.tar.gz
+    linux_amd64: sha256:f2eb34d0e09bbe5b2186e7bccb710882b0deaab25c661db0f52e9fc64a2b981b
+    # https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_arm64.tar.gz
+    linux_arm64: sha256:6febcf9bd8695b059ae7a0b77dc16196df4128bebc6f2703c2415c60ff44d3dd

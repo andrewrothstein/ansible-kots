@@ -36,4 +36,4 @@ dl_ver() {
     dl $ver $lchecksums linux arm64
 }
 
-dl_ver ${1:-1.124.5}
+dl_ver ${1:-1.134.9}
